@@ -32,12 +32,14 @@
     </table>
 
     <form>
-        <label for="tempo">
+        <label for="valor">
             Valor:
-            <input type="number" name="tempo" id="tempo" min="0" max="120">
+            <input required type="number" name="valor" id="valor" min="0.00" max="120.00" step="0.01">
         </label>
         <input type="submit" value="Calcular">
     </form>
+
+    <p id="resultado"></p>
 </body>
 
 </html>
