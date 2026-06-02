@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de parquimetro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <table>
+        <thead>
+            <th>Tempo</th>
+            <th>Valor</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>30 minutos</td>
+                <td>R$ 1,00</td>
+            </tr>
+            <tr>
+                <td>60 minutos</td>
+                <td>R$ 1,75</td>
+            </tr>
+            <tr>
+                <td>120 minutos</td>
+                <td>R$ 3,00</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <form>
+        <label for="tempo">
+            Valor:
+            <input type="number" name="tempo" id="tempo" min="0" max="120">
+        </label>
+        <input type="submit" value="Calcular">
+    </form>
+</body>
+
+</html>
